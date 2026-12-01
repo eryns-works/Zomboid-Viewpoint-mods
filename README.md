@@ -40,3 +40,6 @@ After that, it should be ready. Just select the custom sandbox preset and play.
 ![7](Screenshots/screenshot_01-12-2026_08-42-44.webp)
 ![8](Screenshots/screenshot_01-12-2026_08-59-36.webp)
 ![9](Screenshots/screenshot_01-12-2026_08-59-04.webp)
+![10](Screenshots/screenshot_01-12-2026_09-00-19.webp)
+![11](Screenshots/screenshot_01-12-2026_09-00-39.webp)
+
