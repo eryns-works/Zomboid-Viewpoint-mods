@@ -1,2 +1,30 @@
-# Zomboid-Viewpoint-mods
+# Eryn's Viewpoint Preset
 For Project Zomboid game version 42.22.2
+
+This is a Vanilla+ modlist with a medium-lightweight shader preset (based on the default shader), for use with Project Viewpoint.
+
+# Installation
+Download this Collection on Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=3848661948
+
+Make sure to complete the manual installation steps for ZombieBuddy, selecting "1" through the installer.
+
+# Shader
+Unzip the shader files (ErynShader.zip) to C:\Users\Eryn\Zomboid\viewpoint-shaderpacks\ErynShader\
+
+# Viewpoint settings
+Copy "viewpoint-live.properties" to C:\Users\Eryn\Zomboid\
+
+# Sandbox Settings
+Copy "ErynSandboxPresetForViewpoint.cfg" to C:\Users\Eryn\Zomboid\Sandbox Presets\
+
+# Load Order
+In-game, from the main menu, go to the mods menu. At the bottom is a button called "ADD". Copy everything in "ZomboidViewpointLoadOrder.txt" and paste it into the ADD field. This should provide the load order for the mods.
+If this fails for some reason, just search the mods menu for "lib" and move them all to the top. 
+1) ZombieBuddy
+2) Lugli Fast Loading
+3) Viewpoint
+4) DAMN lib, tsar's lib, etc. All library mods.
+
+After that, it should be ready to play.
+
+# Screenshots
