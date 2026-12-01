@@ -11,6 +11,8 @@ Make sure to complete the manual installation steps for ZombieBuddy, selecting "
 # Shader
 Unzip the shader files (ErynShader.zip) to C:\Users\Eryn\Zomboid\viewpoint-shaderpacks\ErynShader\
 
+Enable the Shader in viewpoint options ("O" hotkey)
+
 # Viewpoint settings
 Copy "viewpoint-live.properties" to C:\Users\Eryn\Zomboid\
 
@@ -19,12 +21,13 @@ Copy "ErynSandboxPresetForViewpoint.cfg" to C:\Users\Eryn\Zomboid\Sandbox Preset
 
 # Load Order
 In-game, from the main menu, go to the mods menu. At the bottom is a button called "ADD". Copy everything in "ZomboidViewpointLoadOrder.txt" and paste it into the ADD field. This should provide the load order for the mods.
-If this fails for some reason, just search the mods menu for "lib" and move them all to the top. 
+If this fails for some reason, just search the mods menu for "lib" and move them all near the top. 
 1) ZombieBuddy
 2) Lugli Fast Loading
 3) Viewpoint
 4) DAMN lib, tsar's lib, etc. All library mods.
+5) Everything else (dependencies as needed)
 
-After that, it should be ready to play.
+After that, it should be ready. Just select the custom sandbox preset and play.
 
 # Screenshots
