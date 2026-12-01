@@ -31,3 +31,12 @@ If this fails for some reason, just search the mods menu for "lib" and move them
 After that, it should be ready. Just select the custom sandbox preset and play.
 
 # Screenshots
+![1](Screenshots/screenshot_01-12-2026_08-56-48.webp)
+![2](Screenshots/screenshot_01-12-2026_08-57-32.webp)
+![3](Screenshots/screenshot_01-12-2026_08-58-54.webp)
+![4](Screenshots/screenshot_01-12-2026_08-22-10.webp)
+![5](Screenshots/screenshot_01-12-2026_08-28-57.webp)
+![6](Screenshots/screenshot_01-12-2026_08-37-02.webp)
+![7](Screenshots/screenshot_01-12-2026_08-42-44.webp)
+![8](Screenshots/screenshot_01-12-2026_08-59-36.webp)
+![9](Screenshots/screenshot_01-12-2026_08-59-04.webp)
