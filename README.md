@@ -27,6 +27,7 @@ If this fails for some reason, just search the mods menu for "lib" and move them
 3) Viewpoint
 4) DAMN lib, tsar's lib, etc. All library mods.
 5) Everything else (dependencies as needed)
+Last) KI5 Vehicle Parts Fix
 
 After that, it should be ready. Just select the custom sandbox preset and play.
 
