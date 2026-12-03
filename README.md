@@ -35,7 +35,11 @@ If this fails for some reason, just search the mods menu for "lib" and move them
 After that, it should be ready. Just select the custom sandbox preset and play.
 
 # new performance version Screenshots
-
+![1](Screenshots/screenshot_03-12-2026_07-51-44.webp)
+![2](Screenshots/screenshot_03-12-2026_07-00-52.webp)
+![3](Screenshots/screenshot_03-12-2026_07-38-45.webp)
+![4](Screenshots/screenshot_03-12-2026_07-39-22.webp)
+![5](Screenshots/screenshot_03-12-2026_08-16-17.webp)
 
 # Old version (1.0) Screenshots
 ![1](Screenshots/screenshot_01-12-2026_08-56-48.webp)
