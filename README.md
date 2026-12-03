@@ -9,7 +9,7 @@ Download this Collection on Steam: https://steamcommunity.com/sharedfiles/filede
 Make sure to complete the manual installation steps for ZombieBuddy, selecting "1" through the installer.
 
 # Shader
-Unzip the shader files (ErynShader.zip) to C:\Users\Eryn\Zomboid\viewpoint-shaderpacks\ErynShader\
+Unzip the shader files (Eryn-Preset.zip) to C:\Users\Eryn\Zomboid\viewpoint-shaderpacks\Eryn Preset\
 
 Enable the Shader in viewpoint options ("O" hotkey)
 
