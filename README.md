@@ -13,8 +13,10 @@ Unzip the shader files (Eryn-Preset.zip) to C:\Users\Eryn\Zomboid\viewpoint-shad
 
 Enable the Shader in viewpoint options ("O" hotkey)
 
-# Viewpoint properties & base game options
+# Viewpoint properties
 Copy "viewpoint-live.properties" to C:\Users\Eryn\Zomboid\
+
+# Base Game options
 Copy "options.ini" to C:\Users\Eryn\Zomboid
 
 # Sandbox Settings
