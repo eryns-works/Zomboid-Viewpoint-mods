@@ -8,10 +8,12 @@ Download this Collection on Steam: https://steamcommunity.com/sharedfiles/filede
 
 Make sure to complete the manual installation steps for ZombieBuddy, selecting "1" through the installer.
 
+Set 16+ GB of RAM in ProjectZomboid64.json. Less than this and it will likely crash. I have seen usage exceed 16GB in gameplay; mine is currently set to 24GB.
+
 # Shader
 Unzip the shader files (Eryn-Preset.zip) to C:\Users\Eryn\Zomboid\viewpoint-shaderpacks\Eryn Preset\
 
-Enable the Shader in viewpoint options ("O" hotkey)
+Enable the Shader in viewpoint options ("delete" hotkey)
 
 # Viewpoint properties
 Copy "viewpoint-live.properties" to C:\Users\Eryn\Zomboid\
